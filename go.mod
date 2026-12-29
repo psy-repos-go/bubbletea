@@ -5,19 +5,19 @@ retract v2.0.0-beta1 // We add a "." after the "beta" in the version number.
 go 1.26.0
 
 require (
-	charm.land/cvt v1.0.0
+	charm.land/cvt v1.1.0
 	github.com/charmbracelet/colorprofile v0.4.3
 	github.com/charmbracelet/ultraviolet v0.0.0-20261229025949-248a43a2084f
-	github.com/charmbracelet/x/ansi v0.12.0
-	github.com/charmbracelet/x/exp/golden v0.0.0-20241212170349-ad4b7ae0f25f
+	github.com/charmbracelet/x/ansi v0.12.1
+	github.com/charmbracelet/x/exp/golden v0.1.0
 	github.com/charmbracelet/x/term v0.2.2
-	github.com/lucasb-eyer/go-colorful v1.4.1
+	github.com/lucasb-eyer/go-colorful v1.5.0
 	github.com/muesli/cancelreader v0.2.2
-	golang.org/x/sys v0.47.0
+	golang.org/x/sys v0.51.0
 )
 
 require (
-	github.com/aymanbagabas/go-udiff v0.2.0 // indirect
+	github.com/aymanbagabas/go-udiff v0.4.1 // indirect
 	github.com/bits-and-blooms/bitset v1.24.6 // indirect
 	github.com/charmbracelet/x/exp/ordered v0.1.0 // indirect
 	github.com/charmbracelet/x/termios v0.1.1 // indirect
